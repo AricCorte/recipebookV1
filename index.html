@@ -1,0 +1,95 @@
+<html>
+<!DOCTYPE>
+    <head>
+        <title>Program 2</title>
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+    <style>
+      
+    </style>
+    <body bgcolor="#ece0ca" align="center">
+        <center>
+            <header class="headermain">
+                <button id="button4" class="BI1" onclick="details()"  ><img  class="image1" src="menu.png" alt="menu"></button>
+                <div class="headermain-links">
+                <a href="#section-1">home</a>
+                <a href="#section-2">profiles</a>
+                <a href="#section-3">recipes</a>
+                </div>
+                <button id="button1" class="BI1" onclick="details()" ><img  class="image1" src="grocery-store.png" alt="menu"></button>
+            </header>
+            <div id="details-main">
+                <div id="details" class="d1">
+                <h1>fill in your details <button id="cancel" onclick="cancel()" ></button> </h1>
+                <p><big><strong>the purpose of this form is to:</big></strong></p>
+                <ol start="1" type="A">
+                    <li>fill in user details</li>
+                    <li>gather critical information</li>
+                    <li>get feedback</li>
+                </ol>
+                <form class="frm">
+                    <label for="fname">full name</label>
+                    <input type="text" size="20" name="fname"><br><br>
+                    <input type="radio" id="gender" name="gen" value="male">
+                    <label for="gender">male</label>
+                    <input type="radio" name="gen" value="female">
+                    <label for="gender">female</label><br><br>
+                    <input type="checkbox" id="foodtype" name="food" value="foodtype">
+                    <label for="Veg">Veg</label>
+                    <input type="checkbox" id="foodtype" name="food" value="foodtype">
+                    <label for="NonVeg">NonVeg</label><br><br>
+                      <label for="rate">Choose a rate:</label>
+                          <select name="rating" id="rate">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                        </select><br><br>
+                    <input type="button" class="button-main" onclick="document.getElementById('details').style.display ='none'" value="submit">
+                    <input type="button" class="button-main" onclick="document.getElementById('details').style.display ='none'" value="reset">  
+                </form>
+                </div>  
+            </div>    
+            <div class="section-1" id="section-1">
+                <p class="Plately">Plately.</p>
+                <div id="section-1-images" class="container1">
+                    <img id="section-1-img" class="container-images" src="1 (1).png" alt="">
+                    <img id="section-1-img" class="container-images" src="1 (2).png" alt="">
+                    <img id="section-1-img" class="container-images" src="img4.png" alt="">
+                    <img id="section-1-img" class="container-images" src="3 (1).png" alt="">
+                    <img id="section-1-img" class="container-images" src="3 (2).png" alt="">
+                    <img id="section-1-img" class="container-images" src="3 (3).png" alt="">
+                </div>
+            </div>
+            <div class="section-2" id="section-2">
+                <div class="section-2-block1-images1">
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><h3>Name: Aric corte </h3><br>I am a very fancy chef and I cook the best dishes eveerrrr</p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><h3>Name: Aric corte </h3><br>I am a very fancy chef and I cook the best dishes eveerrrr</p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><h3>Name: Aric corte </h3><br>I am a very fancy chef and I cook the best dishes eveerrrr</p></div>
+                </div>    
+                <div class="section-2-block1-images1">
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><h3>Name: Aric corte </h3><br>I am a very fancy chef and I cook the best dishes eveerrrr</p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><h3>Name: Aric corte </h3><br>I am a very fancy chef and I cook the best dishes eveerrrr</p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><h3>Name: Aric corte </h3><br>I am a very fancy chef and I cook the best dishes eveerrrr</p></div>
+                </div>    
+            </div>
+            
+    <script>
+    function details(){
+        document.getElementById('details').style.display ='block';
+        document.getElementById('details-main').style.animationPlayState = "running";
+    }
+
+    function cancel(){
+        location.reload();
+        document.getElementById('details').style.display ='none'
+    }
+
+    </script>
+     
+    
+       </center>
+    </body>
+</html>
