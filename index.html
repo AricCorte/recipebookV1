@@ -1,0 +1,161 @@
+<html>
+<!DOCTYPE>
+    <head>
+        <title>Program 2</title>
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+    <style>
+      
+    </style>
+    <body bgcolor="#ece0ca" align="center">
+        <center>
+            <header class="headermain">
+                <button id="button4" class="BI1" onclick="details()"  ><img  class="image1" src="menu.png" alt="menu"></button>
+                <div class="headermain-links">
+                <a href="#section-1">home</a>
+                <a href="#section-2">profiles</a>
+                <a href="#section-3">recipes</a>
+                </div>
+                <button class="BI1"  onclick="details()" ><img  class="image1" src="grocery-store.png" alt="menu"></button>
+            </header>
+            <div class="details-main" id="details-main" onclick="nothing()">
+                <div id="details" class="d1">
+                <h1 class="login">LOGIN <button id="cancel" onclick="cancel()" ></button> </h1>
+                <p class="details-2"><big><strong>the purpose of this form is to:</big></strong></p>
+                <ol start="1" type="A">
+                    <li>fill in user details</li>
+                    <li>gather critical information</li>
+                    <li>get feedback</li>
+                </ol>
+                <form class="frm" id="frm" name="myForm" onsubmit="validateForm()" >
+                    <label for="fname" >full name</label>
+                    <input type="text" class="frm-input-text" placeholder="full name" size="20" name="fname"><br><br>
+                    <input type="radio" class="frm-input-radio" id="gender" name="gen" value="male">
+                    <label for="gender">male</label>
+                    <input type="radio"class="frm-input-radio" name="gen" value="female">
+                    <label for="gender">female</label>
+                    <input type="radio"class="frm-input-radio" name="gen" value="other">
+                    <label for="gender">other</label><br><br>
+                    <input type="checkbox" id="foodtype" name="food" value="foodtype">
+                    <label for="Veg">Veg</label>
+                    <input type="checkbox" id="foodtype" name="food" value="foodtype">
+                    <label for="NonVeg">NonVeg</label><br><br>
+                      <label for="rate">Choose a rate:</label>
+                          <select name="rating" id="rate">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                        </select><br><br>
+                    <input type="button" class="button-main" onclick="validateForm()" value="submit" name="submit">
+                    <input type="button" class="button-main" onclick="resetForm()" value="reset" name="reset">  
+                </form>
+                </div>  
+            </div>  
+            <div class="section-1" id="section-1">
+                <p class="Plately">Plately.</p>
+                <div id="section-1-images" class="container1">
+                    <img id="section-1-img" class="container-images" src="1 (1).png" alt="">
+                    <img id="section-1-img" class="container-images" src="1 (2).png" alt="">
+                    <img id="section-1-img" class="container-images" src="img4.png" alt="">
+                    <img id="section-1-img" class="container-images" src="3 (1).png" alt="">
+                    <img id="section-1-img" class="container-images" src="3 (2).png" alt="">
+                    <img id="section-1-img" class="container-images" src="3 (3).png" alt="">
+                </div>
+            </div>
+            <div class="section-2" id="section-2">
+                <p class="sec-Heading">profiles</p>
+                <div class="section-2-block1-images1">
+                    <div class="block1" id="block1"><img id="block-image" src="aric.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><p class="block1-name" >Aric corte </p><br><p class="block1-text">I am a very fancy chef and I cook the best dishes eveerrrr</p></p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="albert.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><p class="block1-name">Alberto Diabeto</p><br><p class="block1-text">Nom nom pizza pasta</p></p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="armaan.jpeg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><p class="block1-name">Armaan Singh </p><br><p class="block1-text">yessss good pizza I make mama miaaaa</p></p></div>
+                </div>    
+                <div class="section-2-block1-images1">
+                    <div class="block1" id="block1"><img id="block-image" src="leanne.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><p class="block1-name">Leanne Joseph </p><br><p class="block1-text">I scream you scream we all scream for ice-scream</p></p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="david.jpg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><p class="block1-name"> David Epstine </p><br><p class="block1-text">Hurry Hurry burns the curry</p></p></div>
+                    <div class="block1" id="block1"><img id="block-image" src="arjune.jpeg" alt="user-image"><br><img class="rating" src="rating.png" alt=""><p class="section-2-block1-text"><p class="block1-name">Arjun K </p><br><p class="block1-text">Yum Yum Fried Rice</p></p></div>
+                </div>    
+            </div>
+            <div class="section-3" id="section-3">
+                <p class="sec-Heading">FOOD</p>
+                <div class="grid">
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="pizza.png" alt="food" class="flipimg"> <p class="flip-title">pizza</p></div><div class="sec3-flipback"><p class="fliptext">Pizza originated in Naples, Italy, evolving from ancient flatbreads into a quick, cheap meal for the city's working poor during the 18th and early 19th centuries.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="burger.png" alt="food" class="flipimg"> <p class="flip-title">burger</p></div><div class="sec3-flipback"><p class="fliptext">A burger is a popular food made of a cooked meat or veggie patty placed inside a sliced bread bun. It is often topped with cheese, lettuce, tomato, and sauces like ketchup.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="pasta.png" alt="food" class="flipimg"> <p class="flip-title">pasta</p></div><div class="sec3-flipback"><p class="fliptext">Pasta is a type of food typically made from an unleavened dough of wheat flour mixed with water or eggs, and formed into sheets or other shapes, then cooked by boiling or baking. </p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="friedricepng.png" alt="food" class="flipimg"> <p class="flip-title">Fried-rice</p></div><div class="sec3-flipback"><p class="fliptext">Fried rice is a dish of cooked rice that has been stir-fried in a wok or a frying pan and is usually mixed with other ingredients such as eggs, vegetables, seafood, or meat. It is often eaten as a main dish or as an accompaniment to another dish.</p> </div></div></div>
+                </div>
+                <div class="grid">
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="fries.png" alt="food" class="flipimg"> <p class="flip-title">pizza</p></div><div class="sec3-flipback"><p class="fliptext">French fries, or simply fries, also known as french fried potatoes, chips, and finger chips, are batonnet or julienne-cut deep-fried potatoes of disputed origin.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="taco.png" alt="food" class="flipimg"> <p class="flip-title">taco</p></div><div class="sec3-flipback"><p class="fliptext">A taco is a traditional Mexican dish consisting of a small hand-sized corn- or wheat-based tortilla topped with a filling. The tortilla is then folded around the filling and eaten by hand. Wikipedia</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="sushi.png" alt="food" class="flipimg"> <p class="flip-title">sushi</p></div><div class="sec3-flipback"><p class="fliptext">Sushi is a traditional Japanese dish made with vinegared rice, typically seasoned with sugar and salt, and combined with a variety of ingredients, such as seafood, vegetables, or meat; raw seafood is the most common, although some may be cooked.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="chicken.png" alt="food" class="flipimg"> <p class="flip-title">chicken</p></div><div class="sec3-flipback"><p class="fliptext">Chicken is the most consumed meat in the world. Owing to the relative ease and low cost of raising chickens—in comparison to mammals such as cattle or pigs—chicken meat and chicken eggs have become prevalent in numerous cuisines.</p> </div></div></div>
+                    </div>
+              
+                 
+            </div>
+            
+    <script>
+    function resetForm(){
+        alert("form reset");
+        document.getElementById("frm").reset();
+    }
+
+    function details(){
+        document.getElementById('details').style.display ='block';
+        document.getElementById('details-main').style.animationPlayState = "running";
+    }
+
+    function cancel(){
+               document.getElementById('details').style.display ='none';
+    }
+
+    function validateForm() {
+    let namePattern=/^[A-Za-z ]+$/;
+    let text_input = document.getElementById("frm-input-text");
+
+    if(text_input==""){
+        alert("Fill in all details please")
+        }
+        else if(!namePattern.test(text_input))
+        {
+        alert("only alphabets is allowed")
+        document.getElementById('details').style.display ='block';
+        }if (valid==true){
+        document.getElementById('details').style.display ='none';
+    }
+    }
+
+    document.addEventListener('keydown', (event) => {
+        if(event.key === 'Escape'|| event.key === 'enter') {
+            document.getElementById('details').style.display ='none';
+            console.log('The user clicked somewhere on the page!');
+        }
+    });
+
+    document.addEventListener('click', (event) => {
+        if(event.target.id === 'details-main') {
+            document.getElementById('details').style.display ='none';
+            console.log('The user clicked somewhere on the page!');
+        }
+    });
+
+    const detailsMain = document.getElementById('details-main');
+
+    function nothing(){
+        console.log('The user clicked somewhere on the page!');
+        detailsMain.addEventListener('click', (event) => {
+        if(event.target.id === 'details-main') {
+            document.getElementById('details').style.display ='block';
+            console.log('The user clicked somewhere on the page!');
+        }
+    });
+    }
+
+    </script>
+     
+    
+       </center>
+    </body>
+</html>
