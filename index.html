@@ -11,7 +11,10 @@
     <body bgcolor="#ece0ca" align="center">
         <center>
             <header class="headermain">
-                <button id="button4" class="BI1" onclick="details()"  ><img  class="image1" src="menu.png" alt="menu"></button>
+                <div class="part-1">
+                    <button id="button4" class="BI1" onclick="details()"  ><img  class="image1" src="menu.png" alt="menu"></button>
+                    <h1 class="user-name"style="position: absolute;padding-left: 200px; top: 4px;">hello there!</h1>
+                </div>
                 <div class="headermain-links">
                 <a href="#section-1">home</a>
                 <a href="#section-2">profiles</a>
@@ -21,16 +24,18 @@
             </header>
             <div class="details-main" id="details-main" onclick="nothing()">
                 <div id="details" class="d1">
-                <h1 class="login">LOGIN <button id="cancel" onclick="cancel()" ></button> </h1>
+                <h1 class="login">LOGIN<button id="cancel" onclick="cancel()"></button> </h1>
                 <p class="details-2"><big><strong>the purpose of this form is to:</big></strong></p>
                 <ol start="1" type="A">
                     <li>fill in user details</li>
                     <li>gather critical information</li>
                     <li>get feedback</li>
                 </ol>
-                <form class="frm" id="frm" name="myForm" onsubmit="validateForm()" >
-                    <label for="fname" >full name</label>
-                    <input type="text" class="frm-input-text" placeholder="full name" size="20" name="fname"><br><br>
+                <form class="frm" id="frm" name="frm" >
+                    <label for="fname">Name:</label>
+                    <input type="text" id="fname" class="fname"><br>
+                    <label for="password">Password:</label>
+                    <input type="password" id="frm-input-password"><br> <br>
                     <input type="radio" class="frm-input-radio" id="gender" name="gen" value="male">
                     <label for="gender">male</label>
                     <input type="radio"class="frm-input-radio" name="gen" value="female">
@@ -49,8 +54,8 @@
                             <option value="">4</option>
                             <option value="">5</option>
                         </select><br><br>
-                    <input type="button" class="button-main" onclick="validateForm()" value="submit" name="submit">
-                    <input type="button" class="button-main" onclick="resetForm()" value="reset" name="reset">  
+                    <input type="submit" class="button-main"  value="submit" name="submit">
+                    <input type="reset" class="button-main" onclick="resetForm()" value="reset" name="reset">  
                 </form>
                 </div>  
             </div>  
@@ -81,78 +86,128 @@
             <div class="section-3" id="section-3">
                 <p class="sec-Heading">FOOD</p>
                 <div class="grid">
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="pizza.png" alt="food" class="flipimg"> <p class="flip-title">pizza</p></div><div class="sec3-flipback"><p class="fliptext">Pizza originated in Naples, Italy, evolving from ancient flatbreads into a quick, cheap meal for the city's working poor during the 18th and early 19th centuries.</p> </div></div></div>
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="burger.png" alt="food" class="flipimg"> <p class="flip-title">burger</p></div><div class="sec3-flipback"><p class="fliptext">A burger is a popular food made of a cooked meat or veggie patty placed inside a sliced bread bun. It is often topped with cheese, lettuce, tomato, and sauces like ketchup.</p> </div></div></div>
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="pasta.png" alt="food" class="flipimg"> <p class="flip-title">pasta</p></div><div class="sec3-flipback"><p class="fliptext">Pasta is a type of food typically made from an unleavened dough of wheat flour mixed with water or eggs, and formed into sheets or other shapes, then cooked by boiling or baking. </p> </div></div></div>
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="friedricepng.png" alt="food" class="flipimg"> <p class="flip-title">Fried-rice</p></div><div class="sec3-flipback"><p class="fliptext">Fried rice is a dish of cooked rice that has been stir-fried in a wok or a frying pan and is usually mixed with other ingredients such as eggs, vegetables, seafood, or meat. It is often eaten as a main dish or as an accompaniment to another dish.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"> <img src="pizza.png" alt="food" class="flipimg"> <p class="flip-title">pizza</p></div><div class="sec3-flipback"><p class="fliptext">Pizza originated in Naples, Italy, evolving from ancient flatbreads into a quick, cheap meal for the city's working poor during the 18th and early 19th centuries.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><img src="burger.png" alt="food" class="flipimg"> <p class="flip-title">burger</p></div><div class="sec3-flipback"><p class="fliptext">A burger is a popular food made of a cooked meat or veggie patty placed inside a sliced bread bun. It is often topped with cheese, lettuce, tomato, and sauces like ketchup.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><img src="pasta.png" alt="food" class="flipimg"> <p class="flip-title">pasta</p></div><div class="sec3-flipback"><p class="fliptext">Pasta is a type of food typically made from an unleavened dough of wheat flour mixed with water or eggs, and formed into sheets or other shapes, then cooked by boiling or baking. </p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><img src="friedricepng.png" alt="food" class="flipimg"> <p class="flip-title">Fried-rice</p></div><div class="sec3-flipback"><p class="fliptext">Fried rice is a dish of cooked rice that has been stir-fried in a wok or a frying pan and is usually mixed with other ingredients such as eggs, vegetables, seafood, or meat. It is often eaten as a main dish or as an accompaniment to another dish.</p> </div></div></div>
                 </div>
                 <div class="grid">
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="fries.png" alt="food" class="flipimg"> <p class="flip-title">pizza</p></div><div class="sec3-flipback"><p class="fliptext">French fries, or simply fries, also known as french fried potatoes, chips, and finger chips, are batonnet or julienne-cut deep-fried potatoes of disputed origin.</p> </div></div></div>
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="taco.png" alt="food" class="flipimg"> <p class="flip-title">taco</p></div><div class="sec3-flipback"><p class="fliptext">A taco is a traditional Mexican dish consisting of a small hand-sized corn- or wheat-based tortilla topped with a filling. The tortilla is then folded around the filling and eaten by hand. Wikipedia</p> </div></div></div>
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="sushi.png" alt="food" class="flipimg"> <p class="flip-title">sushi</p></div><div class="sec3-flipback"><p class="fliptext">Sushi is a traditional Japanese dish made with vinegared rice, typically seasoned with sugar and salt, and combined with a variety of ingredients, such as seafood, vegetables, or meat; raw seafood is the most common, although some may be cooked.</p> </div></div></div>
-                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"><!--add text here--> <img src="chicken.png" alt="food" class="flipimg"> <p class="flip-title">chicken</p></div><div class="sec3-flipback"><p class="fliptext">Chicken is the most consumed meat in the world. Owing to the relative ease and low cost of raising chickens—in comparison to mammals such as cattle or pigs—chicken meat and chicken eggs have become prevalent in numerous cuisines.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"> <img src="fries.png" alt="food" class="flipimg"> <p class="flip-title">fries</p></div><div class="sec3-flipback"><p class="fliptext">French fries, or simply fries, also known as french fried potatoes, chips, and finger chips, are batonnet or julienne-cut deep-fried potatoes of disputed origin.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"> <img src="taco.png" alt="food" class="flipimg"> <p class="flip-title">taco</p></div><div class="sec3-flipback"><p class="fliptext">A taco is a traditional Mexican dish consisting of a small hand-sized corn- or wheat-based tortilla topped with a filling. The tortilla is then folded around the filling and eaten by hand. Wikipedia</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"> <img src="sushi.png" alt="food" class="flipimg"> <p class="flip-title">sushi</p></div><div class="sec3-flipback"><p class="fliptext">Sushi is a traditional Japanese dish made with vinegared rice, typically seasoned with sugar and salt, and combined with a variety of ingredients, such as seafood, vegetables, or meat; raw seafood is the most common, although some may be cooked.</p> </div></div></div>
+                    <div class="sec3-flip-box"><div class="sec3-flipboxinner"><div class="sec3-flipfront"> <img src="chicken.png" alt="food" class="flipimg"> <p class="flip-title">chicken</p></div><div class="sec3-flipback"><p class="fliptext">Chicken is the most consumed meat in the world. Owing to the relative ease and low cost of raising chickens—in comparison to mammals such as cattle or pigs—chicken meat and chicken eggs have become prevalent in numerous cuisines.</p> </div></div></div>
                     </div>
               
                  
             </div>
             
     <script>
-    function resetForm(){
-        alert("form reset");
-        document.getElementById("frm").reset();
-    }
+let registrations = [];
 
-    function details(){
-        document.getElementById('details').style.display ='block';
-        document.getElementById('details-main').style.animationPlayState = "running";
-    }
 
-    function cancel(){
-               document.getElementById('details').style.display ='none';
-    }
+function resetForm() {
+    alert("Form reset");
+    document.getElementById("frm").reset();
+}
 
-    function validateForm() {
-    let namePattern=/^[A-Za-z ]+$/;
-    let text_input = document.getElementById("frm-input-text");
 
-    if(text_input==""){
-        alert("Fill in all details please")
-        }
-        else if(!namePattern.test(text_input))
-        {
-        alert("only alphabets is allowed")
-        document.getElementById('details').style.display ='block';
-        }if (valid==true){
-        document.getElementById('details').style.display ='none';
-    }
-    }
+function details() {
+    document.getElementById("details").style.display = "block";
+    document.getElementById("details").style.top = "200px";
+    document.getElementById("details-main").style.animationPlayState = "running";
+}
 
-    document.addEventListener('keydown', (event) => {
-        if(event.key === 'Escape'|| event.key === 'enter') {
-            document.getElementById('details').style.display ='none';
-            console.log('The user clicked somewhere on the page!');
-        }
+
+function cancel() {
+    document.getElementById("details").style.display = "none";
+}
+
+
+function getRegistrations(data) {
+    return new Promise(function(resolve) {
+
+        setTimeout(function() {
+            resolve(data);
+        }, 1000);
+
     });
+}
 
-    document.addEventListener('click', (event) => {
-        if(event.target.id === 'details-main') {
-            document.getElementById('details').style.display ='none';
-            console.log('The user clicked somewhere on the page!');
-        }
-    });
 
-    const detailsMain = document.getElementById('details-main');
+document.getElementById("frm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    let namePattern = /^[A-Za-z ]+$/;
+    let name = document.getElementById("fname").value.trim();
+    let password = document.getElementById("frm-input-password").value;
 
-    function nothing(){
-        console.log('The user clicked somewhere on the page!');
-        detailsMain.addEventListener('click', (event) => {
-        if(event.target.id === 'details-main') {
-            document.getElementById('details').style.display ='block';
-            console.log('The user clicked somewhere on the page!');
-        }
-    });
+    document.getElementById("user-name").textContent = "Welcome," + name + "!";
+
+
+    if (name === "") {
+        alert("Please fill in all details");
+        return;
     }
 
+    if (!namePattern.test(name)) {
+        alert("Only alphabets are allowed");
+        return;
+    }
+
+
+    if (password === "") {
+        alert("Please fill in all details");
+        return;
+    }
+
+
+    let registration = {
+        name: name,
+        password: password
+    };
+
+
+    registrations.push(registration);
+
+
+    // Convert JavaScript array into JSON
+    let registrationJSON = JSON.stringify(registrations);
+
+    console.log("JSON Data:", registrationJSON);
+
+
+    // Simulate retrieving the data
+    getRegistrations(registrationJSON)
+        .then(function(data) {
+
+            // Convert JSON back into JavaScript
+            let registeredUsers = JSON.parse(data);
+            console.log("Registered Users:", registeredUsers);
+            alert("Form has been submitted successfully");
+
+        });
+
+
+    document.getElementById("frm").reset();
+
+});
+
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        document.getElementById("details").style.display = "none";
+    }
+
+});
+
+
+document.addEventListener("click", function(event) {
+
+    if (event.target.id === "details-main") {
+        document.getElementById("details").style.display = "none";
+    }
+
+});
     </script>
      
     

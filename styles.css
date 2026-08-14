@@ -60,6 +60,13 @@
             margin: 0px;
         }
 
+        .part-1{
+            display: flex;
+            gap: 60px;
+            align-items: center;
+
+        }
+
         .frm{
             font-size: larger;
             margin: 0px;
@@ -69,8 +76,10 @@
             margin: 0px;
         }
 
-        .frm-input-text{
+        #fname, #frm-input-password{
             width: 200px;
+            /* padding: 5px;\ */
+            margin: 2px;
             border-radius: 0px;
             height: 25px;
         }
@@ -82,7 +91,7 @@
 
 
         #details{
-            display: none;
+            /* display: none; */
             background-color: #ff7f50;
             height: fit-content;
             width: fit-content;
@@ -115,6 +124,13 @@
             border-radius: 300px;
             border: 1px;
         }
+
+       
+
+        .button-main:active{
+            transform: translateY(4px);
+        }
+
         #cancel{
             background-color: rgb(255, 0, 0);
             border-radius: 90px;
