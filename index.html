@@ -3,7 +3,7 @@
     <head>
         <title>Program 2</title>
         <link rel="stylesheet" href="styles.css">
-
+          <script src="script.js"></script>
     </head>
     <style>
       
@@ -13,7 +13,7 @@
             <header class="headermain">
                 <div class="part-1">
                     <button id="button4" class="BI1" onclick="details()"  ><img  class="image1" src="menu.png" alt="menu"></button>
-                    <h1 class="user-name"style="position: absolute;padding-left: 200px; top: 4px;">hello there!</h1>
+                    <p class="username"style="position: absolute;padding-left: 200px; top: 4px;"></p>
                 </div>
                 <div class="headermain-links">
                 <a href="#section-1">home</a>
@@ -22,7 +22,7 @@
                 </div>
                 <button class="BI1"  onclick="details()" ><img  class="image1" src="grocery-store.png" alt="menu"></button>
             </header>
-            <div class="details-main" id="details-main" onclick="nothing()">
+            <div class="details-main" id="details-main" >
                 <div id="details" class="d1">
                 <h1 class="login">LOGIN<button id="cancel" onclick="cancel()"></button> </h1>
                 <p class="details-2"><big><strong>the purpose of this form is to:</big></strong></p>
@@ -33,7 +33,7 @@
                 </ol>
                 <form class="frm" id="frm" name="frm" >
                     <label for="fname">Name:</label>
-                    <input type="text" id="fname" class="fname"><br>
+                    <input type="text" id="fname" class="finame"><br>
                     <label for="password">Password:</label>
                     <input type="password" id="frm-input-password"><br> <br>
                     <input type="radio" class="frm-input-radio" id="gender" name="gen" value="male">
@@ -54,8 +54,8 @@
                             <option value="">4</option>
                             <option value="">5</option>
                         </select><br><br>
-                    <input type="submit" class="button-main"  value="submit" name="submit">
-                    <input type="reset" class="button-main" onclick="resetForm()" value="reset" name="reset">  
+                    <input type="button" class="button-main" onclick="submitForm()" value="submit">
+                    <input type="button" class="button-main" onclick="resetForm()" value="reset">  
                 </form>
                 </div>  
             </div>  
@@ -100,117 +100,9 @@
               
                  
             </div>
-            
-    <script>
-let registrations = [];
+         
+</center>
+</body>            
 
-
-function resetForm() {
-    alert("Form reset");
-    document.getElementById("frm").reset();
-}
-
-
-function details() {
-    document.getElementById("details").style.display = "block";
-    document.getElementById("details").style.top = "200px";
-    document.getElementById("details-main").style.animationPlayState = "running";
-}
-
-
-function cancel() {
-    document.getElementById("details").style.display = "none";
-}
-
-
-function getRegistrations(data) {
-    return new Promise(function(resolve) {
-
-        setTimeout(function() {
-            resolve(data);
-        }, 1000);
-
-    });
-}
-
-
-document.getElementById("frm").addEventListener("submit", function(event) {
-    event.preventDefault();
-    let namePattern = /^[A-Za-z ]+$/;
-    let name = document.getElementById("fname").value.trim();
-    let password = document.getElementById("frm-input-password").value;
-
-    document.getElementById("user-name").textContent = "Welcome," + name + "!";
-
-
-    if (name === "") {
-        alert("Please fill in all details");
-        return;
-    }
-
-    if (!namePattern.test(name)) {
-        alert("Only alphabets are allowed");
-        return;
-    }
-
-
-    if (password === "") {
-        alert("Please fill in all details");
-        return;
-    }
-
-
-    let registration = {
-        name: name,
-        password: password
-    };
-
-
-    registrations.push(registration);
-
-
-    // Convert JavaScript array into JSON
-    let registrationJSON = JSON.stringify(registrations);
-
-    console.log("JSON Data:", registrationJSON);
-
-
-    // Simulate retrieving the data
-    getRegistrations(registrationJSON)
-        .then(function(data) {
-
-            // Convert JSON back into JavaScript
-            let registeredUsers = JSON.parse(data);
-            console.log("Registered Users:", registeredUsers);
-            alert("Form has been submitted successfully");
-
-        });
-
-
-    document.getElementById("frm").reset();
-
-});
-
-
-document.addEventListener("keydown", function(event) {
-
-    if (event.key === "Escape") {
-        document.getElementById("details").style.display = "none";
-    }
-
-});
-
-
-document.addEventListener("click", function(event) {
-
-    if (event.target.id === "details-main") {
-        document.getElementById("details").style.display = "none";
-    }
-
-});
-    </script>
-     
-    
-       </center>
-    </body>
+       
 </html>
